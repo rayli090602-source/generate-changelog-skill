@@ -5,7 +5,7 @@
 set -euo pipefail
 
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-SCRIPT="$PROJECT_DIR/generate-changelog/changelog.sh"
+SCRIPT="$PROJECT_DIR/changelog.sh"
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 REPO="$WORK/sample-repo"
